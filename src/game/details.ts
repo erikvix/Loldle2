@@ -68,7 +68,7 @@ export function pickOptions<T>(correct: T, others: T[], count = 4): T[] {
 
 // Zoom da arte a cada chute errado: começa bem de perto e vai abrindo devagar,
 // para a imagem só ficar fácil depois de muitos erros.
-const ZOOM_LEVELS = [8, 7.4, 6.8, 6.2, 5.7, 5.2, 4.7, 4.3, 3.9, 3.5, 3.1, 2.8, 2.5, 2.2, 1.9, 1.6, 1.35, 1.15, 1]
+const ZOOM_LEVELS = [6.5, 6, 5.5, 5, 4.6, 4.2, 3.8, 3.5, 3.2, 2.9, 2.6, 2.3, 2, 1.75, 1.5, 1.3, 1.15, 1]
 
 export function splashZoom(wrongGuesses: number, revealed: boolean): number {
   return revealed ? 1 : ZOOM_LEVELS[Math.min(wrongGuesses, ZOOM_LEVELS.length - 1)]
