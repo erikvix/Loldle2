@@ -2,7 +2,7 @@ import type { PublicQuote } from '@/data/quotes'
 import { FORGE_ATTEMPTS } from '@/game/forge'
 
 export const MIN_PLAYERS = 2
-export const MAX_PLAYERS = 4
+export const MAX_PLAYERS = 5
 export const ROUNDS = 10
 // Tempo máximo de cada rodada; se ninguém acertar, a resposta é revelada sem pontos.
 export const ROUND_TIME_MS = 90_000
